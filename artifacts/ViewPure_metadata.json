@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.29+commit.ab55807c"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "age",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getter",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"view&pure.sol": "ViewPure"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"view&pure.sol": {
+			"keccak256": "0x47c45a382b64edaca776ff6770ca7cea53bf7962fe86cab354c33b46bf306f39",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://d6d18ec1de142a15cdd78fc0cfe3cda883ffd0c934bfea902725422a5f00fc6b",
+				"dweb:/ipfs/QmTZePCmrtHtK6feQbApoGRrmAoXmCmRxtQuFDy9rWNuyD"
+			]
+		}
+	},
+	"version": 1
+}

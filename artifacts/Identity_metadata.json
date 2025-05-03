@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.29+commit.ab55807c"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "age",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "newage",
+						"type": "uint256"
+					}
+				],
+				"name": "setter",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"fuc1.sol": "identity"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"fuc1.sol": {
+			"keccak256": "0xba420a4b112beab96cfb052fa7771856b3bec72836d8f7ad6e7711274a7b4a5e",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://040a1bc4b84a319b660257fd27aeaa28d40c94f02c78eecd40a2acdc1b246c87",
+				"dweb:/ipfs/QmekYjrFhXNEZw2tC7sX897jFwBpRf7X8sMVGjE6owFJQw"
+			]
+		}
+	},
+	"version": 1
+}

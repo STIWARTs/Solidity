@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.29+commit.ab55807c"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "cx",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"visibility.sol": "C"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"visibility.sol": {
+			"keccak256": "0x7dcf213286087aa1c04c79941c91c7712d14560be1a49c5353e20db0927f2c6e",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://0c8d2e416b9fa1921395acce396dcff08f60c6a011866b94a2c00142d5704589",
+				"dweb:/ipfs/QmaTmJ9x44GrB4trfB2yngjQUS4Rf87szQDaqtcbHVyezp"
+			]
+		}
+	},
+	"version": 1
+}

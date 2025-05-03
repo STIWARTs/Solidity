@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.29+commit.ab55807c"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "money",
+				"outputs": [
+					{
+						"internalType": "uint8",
+						"name": "",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "setter",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"overflowbug.sol": "local"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"overflowbug.sol": {
+			"keccak256": "0x208af889814575a6094c34185f93ed3f228e746d5906d07dd8f31ed6a39bd1e0",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://dac94fbe3ea881fdd59a925e453349d902a38170bf726306779a3f160627fbea",
+				"dweb:/ipfs/QmcwQH2BHtPcApqP16nRqBRpTKfDuxT82n9gpNmwQvxuLY"
+			]
+		}
+	},
+	"version": 1
+}

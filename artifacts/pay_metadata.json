@@ -1,0 +1,73 @@
+{
+	"compiler": {
+		"version": "0.8.29+commit.ab55807c"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getBalance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "payEther",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "sendEtherAccount",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"pay.sol": "pay"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"pay.sol": {
+			"keccak256": "0x43411e6544a9369a45e7da3689685ee21b6d8cf698de91dd2567f8c0809c6fa2",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://6560fff84449c2f08d85f45f685b8ead95a18d80f54018a12825b8cb26a27c21",
+				"dweb:/ipfs/QmV9HqgpuY45HAyzaApL7jUU25xtKMRZnj9JS79AjwHkEe"
+			]
+		}
+	},
+	"version": 1
+}
